@@ -4,6 +4,8 @@ Spring Boot REST + WebSocket backend for the ClothMarket marketplace app (React 
 
 All REST endpoints live under the context path `/api`.
 
+Deployed Link: https://upcloth-market-tanda-backend.onrender.com
+
 ## Tech stack
 
 | Area | Technology |
